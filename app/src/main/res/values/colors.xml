@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Dark Theme Palette -->
+    <color name="background_dark">#121212</color> <!-- Deep Dark Gray -->
+    <color name="surface_dark">#1E1E1E</color>   <!-- Slightly lighter surface gray -->
+    <color name="primary_brand">#BB86FC</color>  <!-- Refined Purple -->
+    <color name="text_primary">#F5F5F5</color>   <!-- Near White -->
+    <color name="text_secondary">#9AA0A6</color> <!-- Stable Muted Gray -->
+    <color name="field_border">#3C4043</color>   <!-- Subtle Border Gray -->
+</resources>
